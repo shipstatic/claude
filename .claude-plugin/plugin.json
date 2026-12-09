@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "shipstatic",
+  "displayName": "ShipStatic",
+  "version": "1.0.0",
+  "description": "Upload your HTML and get a link to share.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "ShipStatic",
+    "email": "hello@shipstatic.com",
+    "url": "https://shipstatic.com"
+  },
+  "homepage": "https://shipstatic.com",
+  "supportUrl": "https://www.shipstatic.com/support",
+  "privacyPolicyUrl": "https://www.shipstatic.com/privacy",
+  "termsOfServiceUrl": "https://www.shipstatic.com/terms",
+  "repository": "https://github.com/shipstatic/claude",
+  "license": "MIT",
+  "keywords": [
+    "shipstatic",
+    "html",
+    "html-hosting",
+    "upload-html",
+    "share-html",
+    "hosting",
+    "website",
+    "deploy",
+    "static-site",
+    "static-hosting",
+    "web-hosting",
+    "publish",
+    "mcp"
+  ]
+}

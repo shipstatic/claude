@@ -1,0 +1,16 @@
+{
+  "name": "shipstatic",
+  "owner": {
+    "name": "ShipStatic",
+    "email": "hello@shipstatic.com"
+  },
+  "description": "ShipStatic's plugin for Claude.",
+  "plugins": [
+    {
+      "name": "shipstatic",
+      "source": "./",
+      "description": "Upload your HTML and get a link to share.",
+      "category": "development"
+    }
+  ]
+}
