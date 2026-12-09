@@ -8,13 +8,6 @@ This plugin connects Claude to ShipStatic. Ask Claude to put a page or a site on
 
 Find **ShipStatic** in Claude's plugin directory and add it.
 
-In Claude Code you can also install it from this repository:
-
-```
-/plugin marketplace add shipstatic/claude
-/plugin install shipstatic@shipstatic
-```
-
 ## Sign in
 
 The first time Claude uses ShipStatic, it asks you to sign in to your ShipStatic account. A free account is enough, and you can make one on the sign-in page. Everything you publish goes into your account and stays online until you delete it.
