@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "shipstatic",
   "displayName": "ShipStatic",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Upload your HTML and get a link to share.",
   "icon": "./.claude-plugin/icon.png",
   "author": {
@@ -11,6 +11,7 @@
     "url": "https://shipstatic.com"
   },
   "homepage": "https://shipstatic.com",
+  "documentationUrl": "https://docs.shipstatic.com/mcp#claude",
   "supportUrl": "https://www.shipstatic.com/support",
   "privacyPolicyUrl": "https://www.shipstatic.com/privacy",
   "termsOfServiceUrl": "https://www.shipstatic.com/terms",
