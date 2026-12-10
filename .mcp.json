@@ -2,7 +2,7 @@
   "mcpServers": {
     "shipstatic": {
       "type": "http",
-      "url": "https://mcp.shipstatic.com/cpl"
+      "url": "https://mcp.shipstatic.com/cld"
     }
   }
 }
